@@ -5,3 +5,7 @@
 Appreciated to have all of you joining MACE. If you would like to be included into this page of adopters list, please append your organization name and contact to the tail of this page, which helps us figure out what we can help. We will invite you to our invite-only events in the future.
 
 Any of the information here won’t be used for promotion and commercial conducts.
+
+
+---------------------
+
